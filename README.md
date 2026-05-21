@@ -1,5 +1,6 @@
 # 🔎 Findly — AI-Powered Universal Shopping Assistant
-Project link: Findly — Find anything, instantly
+
+Project link: https://findlyai-shopping-a-dxic.bolt.host/
 
 Findly is an AI-powered shopping assistant that lets users search real products across multiple stores, compare prices, track items, and receive deal alerts — all in one modern, responsive web app.
 
